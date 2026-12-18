@@ -1,0 +1,42 @@
+
+------------------------------------------------------------------
+                Tipos de ataques
+------------------------------------------------------------------
+- Brute force
+        Tentativa de senha atraves de permutação, onde um programa realiza varia combinações de senhas para entrar no sistema alvo
+    
+
+- Ataque de dicionario
+        Um arquivo de texto chamado "wordlist"contendo diversas palavras comuns utilizadas em senhas ( combinação de senhas simples  )
+
+
+- Ataque hibrido
+     Combinação do ataque de dicionario com o brute force, possui dois tipos:
+        > Mangling rules:  trocar palavras por simbolos ou numeros que comumente as pessoas colocam ao criar senhas
+        >  Junção de listas:  duas wordlist são unidas para gerar e testar uma possivel senha, como nomes e numeros
+
+
+
+
+------------------------------------------------------------------
+         Possiveis soluções aos ataques
+------------------------------------------------------------------
+          > Colocar senhas fortes que combine letras, numeros e caracteres especiais. a senha tambem não pode estar relacionada com dados pessoais do usuario. 
+        > Bloqueio de autenticação por excesso de tentativas incorretas. Configuração a ser utilizada no sistema operacional
+         > Não colocar senhas muito obvias como datas, nomes comuns, nomes proprios, calendario, datas de nascimento ou comemorativas etc.
+         > Algoritmos e mecanismos de segurança automatizados que são baseados em comportamentos comuns do usuario utilizando IA, afim de identificar ações incomuns no sistema operacional e alerta possivel ataque ( bem comum em programas de antivirus )
+        > Testes de segurança utilizando hacks eticos. Utilizado por empresas de cybersegurança
+ 
+
+--------------------------------------------
+          Hacks eticos
+--------------------------------------------
+      Em cybersegurança, os profissionais simulam ataques de hackers em sistemas controlados baseados em linux, como o kali linux, afim de entender como funciona o processo de invasão de sistemas e encontrar possiveis vulnerabilidades, atraves da utilização de ferramentas como o "medusa"  e na realização de testes de segurança.
+      Ha diversos programas que utilizando varios protocolos ao mesmo tempo, e no curso foi aboradada os principais ferramentas utilizadas pelos hackers. foi apresentado tambem uma distribuição do sistema operacional  linux que possui uma vulnerabilidade de segurança, que é muito utilizada pelos profissionais em cybersegurança, o " Metasploitable ".
+       Ele é utilizado para fazer auditoria de sistema operacional, testando os principais protocolos utilizados em programas de computador empresarial conectados a rede, testando as portas de rede e seus principais protocolos utilizados.
+        Apos as analises feitas e seus testes, é possivel descobrir se a rede possui alguma porta aberta e se esta vulneravel a ataques.
+         
+
+
+
+
