@@ -1,2 +1,3 @@
 # Cybersecurity-Hacks_eticos
-Informações sobre ataques contra sistemas de segurança utilizando força bruta e o conceito de hacks eticos  
+ Documento contendo informações sobre ataques hackers comumente utilizados a sistemas vulneraveis, hacks eticos e dicas de mitigação de problemas de segurança
+
